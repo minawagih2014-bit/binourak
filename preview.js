@@ -1,6 +1,6 @@
 (function(){
 /* ملفات PDF. link = رابط خارجي عام (مثل Google Drive) يعمل عند كل الزوار؛ وبدونه يظهر الزر لمن تسمح له المنصة بالتحميل فقط. */
-var PDFS={'work-qowa':{file:'files/qowa.pdf',name:'قوة قيامته.pdf',link:'https://binourak.minawagih2014.workers.dev/files/qowa.pdf'},'work-dalma':{file:'files/dalma.pdf',name:'ضلمة.pdf',link:'https://drive.google.com/file/d/1sSa3RAsG-ggo5urdi3d7U3cTAR60gT3c/view'},'book-wahda':{file:'files/wahda.pdf',name:'الوحدة والتناغم في حياة الكنيسة.pdf',link:'https://drive.google.com/file/d/1hnZIa7OHK1BCVpeE2S2HBAHDDxghD9xx/view'}},saver=null;
+var PDFS={'work-qowa':{file:'files/qowa.pdf',name:'قوة قيامته.pdf',link:'https://drive.google.com/file/d/1VgiHelMG0yxkNq4pvzG4GL6lNnqKZG7P/view'},'work-dalma':{file:'files/dalma.pdf',name:'ضلمة.pdf',link:'https://drive.google.com/file/d/1sSa3RAsG-ggo5urdi3d7U3cTAR60gT3c/view'},'book-wahda':{file:'files/wahda.pdf',name:'الوحدة والتناغم في حياة الكنيسة.pdf',link:'https://drive.google.com/file/d/1hnZIa7OHK1BCVpeE2S2HBAHDDxghD9xx/view'}},saver=null;
 function pdfButton(){var p=PDFS[shown],box=main.querySelector('.cta');if(!p||!box||box.querySelector('[data-pdf]')||!(p.link||saver))return;
   var b=d.createElement(p.link?'a':'button');b.className='btn line';b.dataset.pdf='';b.textContent='تحميل PDF';
   if(p.link){b.href=p.link;b.target='_blank';b.rel='noopener'}else{b.type='button';b.addEventListener('click',function(){b.disabled=true;b.textContent='جارٍ التجهيز…';
