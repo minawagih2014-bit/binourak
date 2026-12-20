@@ -165,3 +165,9 @@ input:not([type=hidden]),select,textarea{background:transparent;border:1px solid
 .about .who{margin:.5rem 0 1.5rem}.about .who dl{margin-top:8px}.about .who dt{font-size:1.25rem}.about .who dd{font-size:1rem;margin:0}
 
 .pv{background:var(--gold);color:var(--navy);text-align:center;font-size:.9rem;padding:6px 16px}.rdr{background:#1A2233;color:#F8F3E7;padding:20px 0 60px}.rdr img{width:min(100% - 24px,720px);margin:0 auto 16px;box-shadow:0 6px 24px rgb(0 0 0/.4)}
+
+.cm{max-width:760px;margin:48px auto 24px;padding-top:28px;border-top:2px solid var(--gold)}.cm h2{font:500 1.6rem/1.4 var(--kufi);margin:0 0 14px}
+.cm-item{padding:12px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}.cm-item b{font-weight:700}.cm-item time{color:var(--soft);font-size:.85rem;margin-inline-start:10px}.cm-item p{margin:4px 0 0;white-space:pre-wrap;line-height:1.9}
+.cm-empty,.cm-note{color:var(--soft)}.cm-form{margin-top:18px;display:grid;gap:12px}.cm-form label{display:grid;gap:4px;font-weight:600}
+.cm-form input,.cm-form textarea{font:inherit;font-weight:400;padding:10px 12px;border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:8px;background:transparent;color:inherit;width:100%}
+.cm-form .btn{justify-self:start}.cm-hp{position:absolute;inset-inline-start:-9999px}.cm-msg{margin:0;min-height:1.5em;color:var(--soft)}
