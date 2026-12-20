@@ -162,4 +162,6 @@ input:not([type=hidden]),select,textarea{background:transparent;border:1px solid
 
 .prose blockquote p{unicode-bidi:plaintext;text-align:start}
 
+.about .who{margin:.5rem 0 1.5rem}.about .who dl{margin-top:8px}.about .who dt{font-size:1.25rem}.about .who dd{font-size:1rem;margin:0}
+
 .pv{background:var(--gold);color:var(--navy);text-align:center;font-size:.9rem;padding:6px 16px}.rdr{background:#1A2233;color:#F8F3E7;padding:20px 0 60px}.rdr img{width:min(100% - 24px,720px);margin:0 auto 16px;box-shadow:0 6px 24px rgb(0 0 0/.4)}
