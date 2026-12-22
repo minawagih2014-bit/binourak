@@ -19,7 +19,7 @@ button.l{background:transparent;color:#0E1B33;border:1.5px solid #0E1B33}button.
 </main>
 <script>
 var K=sessionStorage.getItem('bnk')||'',S='pending',$=function(i){return document.getElementById(i)};
-function api(p,o){o=o||{};o.headers={'x-key':K,'content-type':'application/json'};return fetch(p,o).then(function(r){if(r.status===401)throw'المفتاح غلط.';if(r.status===503)throw'التعليقات لسه مش متفعلة (قاعدة البيانات أو المفتاح السري ناقص).';if(!r.ok)throw'حصلت مشكلة.';return r.json()})}
+function api(p,o){o=o||{};o.headers={'x-key':K,'content-type':'application/json'};return fetch(p,o).then(function(r){if(r.status===401)throw'المفتاح غلط.';if(r.status===503)return r.json().then(function(j){throw{off:'قاعدة البيانات مش متوصلة بالموقع (off).',db:'قاعدة البيانات موجودة بس فيها مشكلة (db).',nokey:'المفتاح السري ADMIN_KEY مش واصل للموقع (nokey).'}[j.error]||('مشكلة: '+j.error)});if(!r.ok)throw'حصلت مشكلة.';return r.json()})}
 function el(t,x){var e=document.createElement(t);if(x!=null)e.textContent=x;return e}
 function load(){var L=$('list');L.textContent='بيحمّل…';api('/api/admin/list?status='+S).then(function(a){L.textContent='';
   if(!a.length)L.append(el('p',S==='pending'?'مفيش تعليقات مستنية.':'مفيش تعليقات منشورة.'));
