@@ -2,6 +2,6 @@
   "name": "binourak",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": ".", "binding": "ASSETS", "not_found_handling": "404-page" },
+  "assets": { "directory": ".", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": ["/api/*", "/googlea35b93c89da96803.html"] },
   "d1_databases": [{ "binding": "DB", "database_name": "binourak-comments" }]
 }
