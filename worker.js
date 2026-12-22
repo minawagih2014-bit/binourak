@@ -15,6 +15,7 @@ async function db(env) {
 export default {
   async fetch(req, env) {
     const u = new URL(req.url), p = u.pathname;
+    if (p === '/googlea35b93c89da96803.html') return new Response('google-site-verification: googlea35b93c89da96803.html', { headers: { 'content-type': 'text/html; charset=utf-8' } });
     if (!p.startsWith('/api/')) return env.ASSETS.fetch(req);
     let D;
     try { D = await db(env); } catch (e) { return J({ error: 'db' }, 503); }

@@ -46,7 +46,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;ba
 dialog{border:0;padding:0;color:inherit;max-width:none;max-height:none}dialog::backdrop{background:rgb(6 12 24/.7)}body:has(dialog[open]){overflow:hidden}
 .dlg{background:var(--night);color:var(--ivory);width:100%;margin:0;padding:20px max(20px,calc((100vw - 760px)/2)) 36px;position:fixed;inset:0 0 auto}
 .x{margin-inline:auto -10px}.dlg.nav{height:100dvh;overflow:auto;padding-top:10px}.dlg.nav .mark{width:56px;margin:0 0 20px}
-.big a{display:block;padding:11px 0;font:500 1.6rem/1.4 var(--kufi);word-spacing:.1em;text-decoration:none;border-bottom:1px solid #1E2F52}.big [aria-current]{color:var(--gold)}
+ul.big a{display:block;padding:11px 0;font:500 1.6rem/1.4 var(--kufi);word-spacing:.1em;text-decoration:none;border-bottom:1px solid #1E2F52}ul.big [aria-current]{color:var(--gold)}
 .sform{display:flex;gap:10px}.sform input{flex:1;min-height:50px;font-size:1.1rem}
 input:not([type=hidden]),select,textarea{background:transparent;border:1px solid currentColor;border-radius:3px;padding:8px 14px;width:100%}
 .dlg .btn{background:var(--gold);border-color:var(--gold);color:var(--navy)}.dlg input::placeholder{color:var(--mist)}
